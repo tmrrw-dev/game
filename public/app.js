@@ -403,7 +403,7 @@ if (!d.halving) {
       shop: $('navShop'),
       pool: $('navPool'),
       rank: $('navRank'),
-         inventory: $('navInventory'),
+              inventory: $('navInventory'),
       referrals: $('navReferrals')
     })[page]?.classList.add('nav-active');
 
